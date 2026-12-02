@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: smndhm/dev-config/ci/setup@faf6f21be57cb567f5c40623b42a7fbed0a1aa68 # main
+      - uses: smndhm/dev-config/ci/setup@a41ffeac3709c35454cede4d0e8b8cbf851c3fa6 # main
 
       # Ubuntu keeps unprivileged programs from creating the namespaces Chrome
       # sandboxes itself in. Lifting that beats running it without a sandbox.
