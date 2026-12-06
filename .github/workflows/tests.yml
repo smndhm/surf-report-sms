@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: smndhm/dev-config/ci/setup@d2aae5ea75d99a4760487e8ea5f38fea788de737 # main
+      - uses: smndhm/dev-config/ci/setup@b7fbc71c6d9f91b6837e18d335b09ccdbc1846b0 # main
       # Ubuntu keeps unprivileged programs from creating the namespaces Chrome
       # sandboxes itself in. Lifting that beats running it without a sandbox.
       - name: Let Chrome sandbox itself
