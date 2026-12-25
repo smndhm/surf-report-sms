@@ -17,7 +17,7 @@
     "puppeteer": "25.19.0"
   },
   "devDependencies": {
-    "@dume/dev-config": "1.5.0",
+    "@dume/dev-config": "2.0.0",
     "oxlint": "1.99.0",
     "prettier": "3.10.3",
     "vitest": "5.1.2"
